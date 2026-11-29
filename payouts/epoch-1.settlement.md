@@ -25,7 +25,7 @@ Default bond-owner attribution (IPP-001 §3). Entitlement = pool × ticket-block
 | 0x291bd021638b9aef86c6d47e29cda1cf3804bafb | — | 0 | 95,531 | 7.0800% | 42,531.6917 |
 | 0x8d138c01765483cb79d787ce5933f609cbfdabcf | adrianleb.eth | 0 | 83,461 | 6.1900% | 37,157.9647 |
 | 0x0b304924faa64b0f040dca67bc5175dd6078db52 | — | 0 | 56,631 | 4.2000% | 25,212.8862 |
-| 0x2179a7a0be3eb10c45a9aeec11f260e2bc4b1a7c | bezpok.eth | 0 | 53,931 | 4.0000% | 24,010.8097 |
+| 0x2179a7a0be3eb10c45a9aeec11f260e2bc4b1a7c | — | 0 | 53,931 | 4.0000% | 24,010.8097 |
 | 0x2deb5ff7d2cdfa92a73f0b0b534e51875c81a5ed | — | 0 | 53,443 | 3.9600% | 23,793.5455 |
 | 0x34aa3f359a9d614239015126635ce7732c18fdf3 | austingriffith.eth | 5 | 505,828 | 37.5300% | 225,201.4591 |
 | 0x8dcb4a4e9621c492a82c0e3e105ab69124c401a2 | — | 0 | 31,544 | 2.3400% | 14,043.8149 |
