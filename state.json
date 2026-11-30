@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T22:21:34.683Z",
-  "headBlock": "26523860",
+  "generatedAt": "2026-11-30T06:41:42.888Z",
+  "headBlock": "26526354",
   "program": {
     "id": "IPP-001",
     "name": "Initial Ciphernode Rewards Program",
@@ -68,11 +68,9 @@
     "0x8577fbe7bb7a2c1ca7616d50e9ade57ebebd8e79": "tomteilors.eth",
     "0x8d138c01765483cb79d787ce5933f609cbfdabcf": "adrianleb.eth",
     "0x97843608a00e2bbc75ab0c1911387e002565dede": "buidlguidl.eth",
-    "0x998f207845419ca45fdf25a0950d156b96bab1fb": "chemy.eth",
     "0x9b5ae497fd1bf885a40d6f99d0c57245761e053c": "terry.eth",
     "0x9d4351a621ef5be55dc265622fd5417e6186fff6": "catonenode.eth",
     "0xa303d8cb0ce470f772a459b4a87acb11b2978db8": "ciphernode.auryn.eth",
-    "0xca4700293bd3b48e7051116635c82546f17a61e3": "samsongq.eth",
     "0xfe952cb6f4b8f4acd5337153da5c7c93dc3e44e1": "zakgriffith.eth"
   },
   "epochs": [
