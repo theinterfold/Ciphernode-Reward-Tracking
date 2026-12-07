@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-06T22:20:19.788Z",
-  "headBlock": "26574108",
+  "generatedAt": "2026-12-07T06:40:12.884Z",
+  "headBlock": "26576601",
   "program": {
     "id": "IPP-001",
     "name": "Initial Ciphernode Rewards Program",
