@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-20T14:22:22.400Z",
-  "headBlock": "26672155",
+  "generatedAt": "2026-12-20T22:21:05.026Z",
+  "headBlock": "26674540",
   "program": {
     "id": "IPP-001",
     "name": "Initial Ciphernode Rewards Program",
@@ -1519,16 +1519,6 @@
       "ens": null,
       "ticketBalanceWei": "6000000000000000000000",
       "tickets": 6,
-      "bondWei": "32000000000000000000000",
-      "banned": false,
-      "active": true
-    },
-    {
-      "node": "0xc4a926a4b8bf90a4858971ebab15095d32698871",
-      "operator": "0x46c6b0c1a4f51699d4c2af4abc5a7b25432a097f",
-      "ens": null,
-      "ticketBalanceWei": "8000000000000000000000",
-      "tickets": 8,
       "bondWei": "32000000000000000000000",
       "banned": false,
       "active": true
